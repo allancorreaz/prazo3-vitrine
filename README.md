@@ -28,4 +28,22 @@ Django, Neon Postgres, Vercel, WhiteNoise.
 
 O Prazo3 é uma ferramenta de apoio. A conferência do prazo, da contagem e do calendário do tribunal é sempre responsabilidade do advogado.
 
-O código-fonte é privado. Parte de [CTRL+3](https://contatoallancorrea.com.br).
+O código-fonte é privado.
+
+## Sobre o projeto
+
+O Prazo3 nasceu para tirar o controle de prazos e processos das planilhas e dos lembretes soltos. Cada escritório tem a sua área, com os dados separados dos demais, e a equipe enxerga o que vence, o que está atrasado e o que mudou nos processos. Também tem agenda, publicações do Diário (DJEN), consulta de andamento pelo DataJud, portal do cliente com mensagens, honorários, relatórios e módulos que cada escritório liga ou desliga. Ao vivo em [prazo3.vercel.app](https://prazo3.vercel.app).
+
+## Autoria
+
+<img src="docs/autoria-allan-correa.webp" alt="Foto de Allan Correa" width="150" align="left" hspace="16">
+
+**Allan Correa** — Analista de Sistemas & Gestor de Projetos · Itaguaí, RJ
+
+Idealizado e desenvolvido por mim. Trabalho com desenvolvimento web, integração entre sistemas, automação de processos e implantação de ERP. Gosto de entender o processo da empresa antes de escrever código e de entregar soluções que funcionem no dia a dia.
+
+[Portfólio](https://contatoallancorrea.com.br) · [GitHub](https://github.com/allancorreaz) · [LinkedIn](https://www.linkedin.com/in/allandemelo) · [Instagram](https://www.instagram.com/allancorreaz) · [WhatsApp](https://wa.me/552129410844)
+
+<br clear="left">
+
+© 2026 Allan Correa. Todos os direitos reservados.
