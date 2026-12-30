@@ -2,9 +2,11 @@
 
 Controle de prazos e processos para escritórios de advocacia.
 
-**Status: em desenvolvimento/homologação**, com demonstração pública.
+**Status: em desenvolvimento/homologação, sem cobrança**, com demonstração pública. Não há planos pagos nem assinatura nesta fase.
 
 **Demo:** https://prazo3.vercel.app
+
+**Cookies:** banner com Aceitar, Recusar e Personalizar em igual destaque; preferências no rodapé do site.
 
 **Privacidade e termos:** [política de privacidade](https://prazo3.vercel.app/privacidade/) · [termos de uso](https://prazo3.vercel.app/termos/) · [cookies](https://prazo3.vercel.app/cookies/)
 
